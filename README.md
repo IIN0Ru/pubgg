@@ -53,7 +53,7 @@
 ```
 export PUBG_API_KEY=키      # developer.pubg.com 에서 발급 (Windows 는 환경 변수에 등록)
 mvn spring-boot:run          # http://localhost:8080
-PUG.GG #https://pubgg.onrender.com/
+PUB.GG #https://pubgg.onrender.com/
 ```
 
 IntelliJ 설정, 프론트 개발(`npm run dev`), 테스트는 [실행 방법](docs/getting-started.md). Docker·환경 변수는 [배포](docs/deployment.md).
